@@ -2,12 +2,14 @@
 ### BSc Computer Science Student at Leeds Beckett University
 ## About Me
 I am a Computer Science Student at Leeds Beckett University, United Kingdom.
-I enjoy learning about technology, programming and problem-solving. I am currently developing my programming skills through university practical sessions personal projects.
+I am passionate about learning how technology works and developing my programming skills.
+My academic background has helped me develop problem-solving, analytical and technical skills.
 ## Education
 - BSc Computer Science
 - Leeds Beckett University, UK
 ## Technical Skills 
-- Python (currently learning)
+(Currently learning)
+-Python programming
 - Git and GitHub
 - Markdown
 - Jupyter Notebooks
@@ -29,7 +31,9 @@ More projects will be added as I continue learning.
 ## Connect with me 
 - GitHub: [aayushaa537] (https://github.com/aayushaa537/aayushaa537/edit/main/README.md)
   -------
-*Learning something new everyday, one line of code at a time.*
+*Learning something new everyday, one line of code at a time.* 
+
+Thank you for visiting my profile!
 
 
 <!--
